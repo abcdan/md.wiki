@@ -64,7 +64,7 @@ jobs:
           port: ${{ secrets.FTP_PORT }}  # Optional, defaults to 21
           local-dir: ./public_html/  # Directory to upload, adjust if needed
           server-dir: ${{ secrets.FTP_DEST_DIR }}  # Optional, specify the destination directory
-          protocol: ftps  # or 'ftp' if your server supports secure FTP
+          protocol: ftps  # or 'ftp' if your server does not support secure FTP
           # If your FTP server requires passive mode, you can enable it:
           # passive: true
           # To ignore certain files, you can use:
